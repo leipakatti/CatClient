@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "catclient",
+  "version": "${version}",
+  "name": "Cat Client",
+  "description": "A cozy Fabric client mod with a Cat menu and cosmetic points.",
+  "authors": ["Cat Client Team"],
+  "environment": "client",
+  "entrypoints": { "client": ["gg.catclient.CatClient"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.1", "java": ">=21", "fabric-api": "*" }
+}
